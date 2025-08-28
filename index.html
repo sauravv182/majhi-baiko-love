@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>I love you so majhi Baiko ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <div id="bg-hearts"></div>
+
+  <main>
+    <header class="hero">
+      <h1>💖 I love you so <span>majhi Baiko</span> 💖</h1>
+      <p class="sub">Endless pyaar with millions of hearts & messages—bas tumhare liye. 🫶</p>
+      <div class="counter" aria-live="polite">
+        <span class="label">Messages shown:</span>
+        <span id="count">0</span> ❤️
+      </div>
+      <button id="muteBtn" aria-pressed="false" title="Toggle heart sounds">🔊</button>
+    </header>
+
+    <section class="wall" aria-label="Endless love wall">
+      <!-- JS will generate multiple scrolling rows -->
+    </section>
+
+    <footer>
+      <p>Made with 💗 just for you.</p>
+    </footer>
+  </main>
+
+  <audio id="pop" preload="auto">
+    <source src="data:audio/mp3;base64,//uQZAAAAAAAAAAAAAAAAAAAA...trimmed..." type="audio/mp3">
+    <!-- Tiny inline stub so it doesn't error; no big dependency -->
+  </audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
